@@ -26,7 +26,7 @@ window.COLLEGES = [
   { name: "NIT Tiruchirappalli", city: "Tiruchirappalli", hub: "Tiruchirappalli", state: "Tamil Nadu", type: "Public", streams: ["engineering","it"], exams: ["JEE Main"], note: "National Institute of Technology" },
   { name: "IIIT Hyderabad", city: "Hyderabad", hub: "Hyderabad", state: "Telangana", type: "Public", streams: ["it","engineering"], exams: ["JEE Main","UGEE"], note: "Computer science focus" },
   { name: "BITS Pilani", city: "Pilani", hub: "Pilani", state: "Rajasthan", type: "Private", streams: ["engineering","it","management"], exams: ["BITSAT"], note: "Deemed university" },
-  { name: "VIT Vellore", city: "Vellore", hub: "Vellore", state: "Tamil Nadu", type: "Private", streams: ["engineering","it"], exams: ["VITEEE"], note: "Deemed university" },
+  { name: "VIT Vellore", city: "Vellore", hub: "Vellore", state: "Tamil Nadu", type: "Private", streams: ["engineering","it"], exams: ["University entrance process"], note: "Deemed university" },
   { name: "Manipal Academy of Higher Education", city: "Manipal", hub: "Manipal", state: "Karnataka", type: "Private", streams: ["engineering","medical","management"], exams: ["MET","NEET UG"], note: "Deemed university" },
   { name: "XLRI Jamshedpur", city: "Jamshedpur", hub: "Jamshedpur", state: "Jharkhand", type: "Private", streams: ["management"], exams: ["XAT"], note: "Business and HR school" },
   { name: "SIBM Pune", city: "Pune", hub: "Pune", state: "Maharashtra", type: "Private", streams: ["management"], exams: ["SNAP"], note: "Symbiosis Institute of Business Management" },
@@ -45,7 +45,7 @@ window.COLLEGES = [
 ];
 
 window.COURSES = [
-  { name: "B.Tech / BE", level: "Undergraduate", years: "4 years", stream: "engineering", eligibility: "Class 12 with Physics, Chemistry and Mathematics", exams: ["JEE Main","JEE Advanced","BITSAT","VITEEE","State CETs"], careers: "Software engineer, civil, mechanical or electrical engineer, data analyst" },
+  { name: "B.Tech / BE", level: "Undergraduate", years: "4 years", stream: "engineering", eligibility: "Class 12 with Physics, Chemistry and Mathematics", exams: ["JEE Main","JEE Advanced","BITSAT","State CETs"], careers: "Software engineer, civil, mechanical or electrical engineer, data analyst" },
   { name: "M.Tech", level: "Postgraduate", years: "2 years", stream: "engineering", eligibility: "B.Tech / BE in a relevant branch", exams: ["GATE"], careers: "Research engineer, design engineer, lecturer, public sector roles" },
   { name: "BCA", level: "Undergraduate", years: "3 years", stream: "it", eligibility: "Class 12, usually with Mathematics", exams: ["CUET UG","University entrance tests"], careers: "Software developer, web developer, system administrator" },
   { name: "MCA", level: "Postgraduate", years: "2 years", stream: "it", eligibility: "BCA or a graduation with Mathematics", exams: ["NIMCET","CUET PG"], careers: "Software architect, cloud engineer, IT consultant" },
@@ -69,7 +69,6 @@ window.EXAMS = [
   { name: "JEE Main", full: "Joint Entrance Examination (Main)", body: "National Testing Agency (NTA)", field: "engineering", for: "B.Tech / BE and B.Arch admissions at NITs, IIITs and other institutes; qualifier for JEE Advanced" },
   { name: "JEE Advanced", full: "Joint Entrance Examination (Advanced)", body: "Organised by one of the IITs on a rotating basis", field: "engineering", for: "B.Tech admission to the Indian Institutes of Technology" },
   { name: "BITSAT", full: "BITS Admission Test", body: "BITS Pilani", field: "engineering", for: "Engineering and science programmes at BITS campuses" },
-  { name: "VITEEE", full: "VIT Engineering Entrance Examination", body: "Vellore Institute of Technology", field: "engineering", for: "B.Tech admission at VIT campuses" },
   { name: "GATE", full: "Graduate Aptitude Test in Engineering", body: "Organised by the IITs and IISc on a rotating basis", field: "engineering", for: "M.Tech admission and recruitment by many public sector companies" },
   { name: "NEET UG", full: "National Eligibility cum Entrance Test (Undergraduate)", body: "National Testing Agency (NTA)", field: "medical", for: "MBBS, BDS and other medical and allied programmes" },
   { name: "NEET PG", full: "National Eligibility cum Entrance Test (Postgraduate)", body: "National Board of Examinations in Medical Sciences (NBEMS)", field: "medical", for: "MD, MS and PG diploma programmes in medicine" },

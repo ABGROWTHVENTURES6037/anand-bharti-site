@@ -53,7 +53,7 @@
 
   /* Home page blocks */
   var ex = document.getElementById("home-exams");
-  if (ex) ex.innerHTML = window.EXAMS.slice(0, 8).map(window.SiteUI.examCard).join("");
+  if (ex) ex.innerHTML = ["JEE Main","JEE Advanced","BITSAT","GATE","NEET UG","NEET PG","CAT","XAT"].map(function (n) { return window.EXAMS.filter(function (e) { return e.name === n; })[0]; }).filter(Boolean).map(window.SiteUI.examCard).join("");
   var co = document.getElementById("home-courses");
   if (co) co.innerHTML = window.COURSES.filter(function (c) { return ["B.Tech / BE","MBBS","MBA / PGDM","BA LLB (Integrated)","BCA","B.Des"].indexOf(c.name) > -1; }).map(window.SiteUI.courseCard).join("");
 })();
